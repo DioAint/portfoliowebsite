@@ -65,3 +65,13 @@ a:focus-visible{outline-color:#a6d7ff}
 .case-next{display:flex;gap:25px;align-items:center;flex-wrap:wrap;margin-top:60px}
 @media(max-width:850px){.case-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.case-section{gap:30px}}
 @media(max-width:650px){.case-study{padding-top:30px;padding-bottom:75px}.back-link{margin-bottom:48px}.case-lede{font-size:16px}.case-facts{gap:23px 15px}.media-hero{min-height:255px;margin-bottom:50px}.case-section{display:block;padding:36px 0}.case-section-heading h2{margin-bottom:20px}.media-grid{grid-template-columns:1fr}.media-grid .media-placeholder:first-child{grid-column:span 1}.media-placeholder{min-height:200px}.case-next{align-items:flex-start;flex-direction:column}}
+
+/* Clickable portfolio cards and CV links */
+.project-clickable{cursor:pointer;transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease}
+.project-clickable:hover,.project-clickable:focus-visible{border-color:#79baff;transform:translateY(-3px);box-shadow:0 12px 35px rgba(0,0,0,.18)}
+.project-clickable:focus-visible{outline:2px solid #a9d1ff;outline-offset:3px}
+.project-clickable a:focus-visible{outline-offset:3px}
+.hero-actions{flex-wrap:wrap}
+.button-cv{color:#c5e1fb;padding:12px 0;border-bottom:1px solid #527b9b}
+.button-cv:hover{color:#ffffff;border-color:#79baff}
+@media(max-width:650px){.hero-actions{gap:17px}.contact-links{flex-wrap:wrap}}
