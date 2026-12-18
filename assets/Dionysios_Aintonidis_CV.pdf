@@ -1,0 +1,87 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5860 >>
+stream
+0.090 0.230 0.380 rg BT /F2 21 Tf 1 0 0 1 44 799 Tm (DIONYSIOS AINTONIDIS) Tj ET
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 774 Tm (GAME DESIGNER  |  UX DESIGN GRADUATE) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 44 755 Tm (The Hague, Netherlands   |   +31 6 87525904   |   dio.aintonidis@gmail.com) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.8 Tf 1 0 0 1 44 740 Tm (dioaint.github.io/portfoliowebsite) Tj ET
+0.850 0.900 0.940 RG .65 w 44 730 m 551 730 l S
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 713 Tm (PROFILE) Tj ET
+0.850 0.900 0.940 RG .65 w 44 703 m 551 703 l S
+0.160 0.220 0.290 rg BT /F1 8.5 Tf 1 0 0 1 44 686 Tm (Bachelor of Science in Communication and Multimedia Design graduate with a Game Design minor. Experience) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.5 Tf 1 0 0 1 44 673.2 Tm (designing and prototyping interconnected gameplay systems in Unity, creating 3D environments and exploring) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.5 Tf 1 0 0 1 44 660.4 Tm (original UX ideation methods. Interested in systems design, progression and player-centered game development.) Tj ET
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 632.5999999999999 Tm (SELECTED PROJECTS) Tj ET
+0.850 0.900 0.940 RG .65 w 44 622.5999999999999 m 551 622.5999999999999 l S
+0.090 0.230 0.380 rg BT /F2 9.3 Tf 1 0 0 1 44 605.5999999999999 Tm (Universal Fantasy Simulator \(UFS\)) Tj ET
+0.290 0.390 0.490 rg BT /F1 8 Tf 1 0 0 1 473 605.5999999999999 Tm (2026-present) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.5 Tf 1 0 0 1 50 588.5999999999999 Tm (-) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 588.5999999999999 Tm (Independent development of a fantasy life simulation RPG in Unity. Prototyped contextual interactions,) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 576.2 Tm (needs, combat, party formations and character progression.) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.5 Tf 1 0 0 1 50 560.8 Tm (-) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 560.8 Tm (Built and tested active and passive skills, cooldowns, mana costs and gameplay UI; iterated on system) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 548.4000000000001 Tm (behavior with play-mode testing and Git.) Tj ET
+0.090 0.230 0.380 rg BT /F2 9.3 Tf 1 0 0 1 44 528 Tm (Night Knight \(Round Phoenix\)) Tj ET
+0.290 0.390 0.490 rg BT /F1 8 Tf 1 0 0 1 473 528 Tm (2021) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.5 Tf 1 0 0 1 50 511.00000000000006 Tm (-) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 511.00000000000006 Tm (Lead 3D designer and game design contributor for a collaborative Unity game demo. Contributed to) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 498.6000000000001 Tm (ideation and level design.) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.5 Tf 1 0 0 1 50 483.2000000000001 Tm (-) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 483.2000000000001 Tm (Modeled nearly all original characters, furniture, props and environment assets in Blender; assembled) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 470.8000000000001 Tm (and refined the playable environment in Unity.) Tj ET
+0.090 0.230 0.380 rg BT /F2 9.3 Tf 1 0 0 1 44 450.40000000000015 Tm (Adventurer's Ideation) Tj ET
+0.290 0.390 0.490 rg BT /F1 8 Tf 1 0 0 1 473 450.40000000000015 Tm (2026) Tj ET
+0.050 0.370 0.690 rg BT /F1 8.5 Tf 1 0 0 1 50 433.40000000000015 Tm (-) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 433.40000000000015 Tm (Created an RPG-inspired UX ideation method using research-grounded character personas and interactive) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 65 421.00000000000017 Tm (narrative scenarios to generate design opportunities.) Tj ET
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 388.6000000000002 Tm (EDUCATION) Tj ET
+0.850 0.900 0.940 RG .65 w 44 378.6000000000002 m 551 378.6000000000002 l S
+0.090 0.230 0.380 rg BT /F2 9.2 Tf 1 0 0 1 44 361.6000000000002 Tm (The Hague University of Applied Sciences) Tj ET
+0.290 0.390 0.490 rg BT /F1 8 Tf 1 0 0 1 490 361.6000000000002 Tm (2019-2026) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.5 Tf 1 0 0 1 44 345.6000000000002 Tm (Bachelor of Science in Communication and Multimedia Design | UX Design specialization | Game Design minor) Tj ET
+0.090 0.230 0.380 rg BT /F2 9 Tf 1 0 0 1 44 330.6000000000002 Tm (IEK Alexandroupolis, Greece) Tj ET
+0.290 0.390 0.490 rg BT /F1 8 Tf 1 0 0 1 490 330.6000000000002 Tm (2013-2014) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.3 Tf 1 0 0 1 44 314.60000000000014 Tm (Coursework in Multimedia, Web Design and Game Development \(not a completed qualification\)) Tj ET
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 287.60000000000014 Tm (ADDITIONAL EXPERIENCE) Tj ET
+0.850 0.900 0.940 RG .65 w 44 277.60000000000014 m 551 277.60000000000014 l S
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 44 260.60000000000014 Tm (Manufacturing and production \(including team leadership\); IT support during Greek military service \(2017-2018\);) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.4 Tf 1 0 0 1 44 248.60000000000014 Tm (fiber-optic installation with Euronet \(2018-2019\).) Tj ET
+0.050 0.370 0.690 rg BT /F2 10 Tf 1 0 0 1 44 221.60000000000014 Tm (SKILLS AND LANGUAGES) Tj ET
+0.850 0.900 0.940 RG .65 w 44 211.60000000000014 m 551 211.60000000000014 l S
+0.160 0.220 0.290 rg BT /F1 8.3 Tf 1 0 0 1 44 194.60000000000014 Tm (Game design: Gameplay systems, level design, interaction design, prototyping, design documentation | Tools:) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.3 Tf 1 0 0 1 44 182.60000000000014 Tm (Unity, Blender, Figma, Git/GitHub, Photoshop | Workflow: UX methods, Agile/Scrum) Tj ET
+0.160 0.220 0.290 rg BT /F1 8.3 Tf 1 0 0 1 44 167.60000000000014 Tm (Greek: Native | English: Cambridge Proficiency C2 | Russian: Fluent spoken, limited written proficiency) Tj ET
+0.850 0.900 0.940 RG .65 w 44 36 m 551 36 l S
+0.290 0.390 0.490 rg BT /F1 7.5 Tf 1 0 0 1 44 22 Tm (PORTFOLIO   dioaint.github.io/portfoliowebsite) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6307
+%%EOF
